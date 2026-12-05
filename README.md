@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Amna! 👋
 
-<!--
-**amna577/amna577** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about technology, software development, and Artificial Intelligence. I enjoy building practical projects and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+
+- HTML, CSS, JavaScript
+- React.js
+- Python
+- SQL
+- On-Page SEO
+- Graphic Design
+
+### 🚀 My Projects
+
+- **VoxAI** – AI-powered multilingual voice assistant
+- **Resume Analyzer** – Resume analysis project
+- **StartupLens** – Startup-focused web application
+- **Weather Predictor** – Weather application using WeatherAPI
+- **Calculator** – Interactive calculator built with HTML, CSS, and JavaScript
+
+### 🌱 Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Frontend Development
+- Software Development
+
+### 📫 Connect With Me
+
+- GitHub: [@amna577](https://github.com/amna577)
+
+---
+
+⭐ Thanks for visiting my profile!
