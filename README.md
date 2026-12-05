@@ -32,10 +32,5 @@ I'm a Computer Science student passionate about technology, software development
 
 - GitHub: [@amna577](https://github.com/amna577)
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amna577&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amna577&layout=compact&theme=tokyonight)
 
 ⭐ Thanks for visiting my profile!
