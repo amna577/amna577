@@ -15,11 +15,11 @@ I'm a Computer Science student passionate about technology, software development
 
 ### 🚀 My Projects
 
-- **VoxAI** – AI-powered multilingual voice assistant
-- **Resume Analyzer** – Resume analysis project
-- **StartupLens** – Startup-focused web application
-- **Weather Predictor** – Weather application using WeatherAPI
-- **Calculator** – Interactive calculator built with HTML, CSS, and JavaScript
+- [VoxAI](https://github.com/amna577/VoxAI) – AI-powered multilingual voice assistant
+- [Resume Analyzer](https://github.com/amna577/Resume-Analyzer) – Resume analysis project
+- [StartupLens](https://github.com/amna577/StartupLens) – Startup-focused web application
+- [Weather Predictor](https://github.com/amna577/Weather-Predictor) – Real-time weather application
+- [Calculator](https://github.com/amna577/Calculator) – Interactive calculator using HTML, CSS, and JavaScript
 
 ### 🌱 Currently Learning
 
